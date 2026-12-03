@@ -43,7 +43,7 @@ orangehrm-selenium-framework/
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/orangehrm-selenium-framework.git
+git clone https://github.com/korabuprashanth/orangehrm-selenium-framework.git
 cd orangehrm-selenium-framework
 
 python -m venv venv
@@ -92,5 +92,5 @@ On every push to `main`, GitHub Actions runs the suite and publishes the report 
 ## Notes
 - The OrangeHRM demo resets periodically and its credentials are public. If logins fail, check the demo site first.
 
-## Author
-**Your Name** · [LinkedIn](https://linkedin.com/in/your-profile) · [Email](mailto:you@example.com)
+## Prashanth JK
+**Prashanth J Korabu** · [LinkedIn](linkedin.com/in/prashanth-korabu-54b252245) · [Email](prashanth.jkorabu@gmail.com)
