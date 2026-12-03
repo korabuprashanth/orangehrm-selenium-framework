@@ -1,6 +1,0 @@
-2026-12-03 11:07:56  [INFO   ]  Open → https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
-2026-12-03 11:07:58  [INFO   ]  Type 'Admin' → ('name', 'username')
-2026-12-03 11:07:58  [INFO   ]  Type 'admin123' → ('name', 'password')
-2026-12-03 11:07:58  [INFO   ]  Click → ('xpath', "//button[@type='submit']")
-2026-12-03 11:08:00  [INFO   ]  Click → ('xpath', "//li[@class='oxd-userdropdown']")
-2026-12-03 11:08:00  [INFO   ]  Click → ('xpath', "//a[text()='Logout']")
