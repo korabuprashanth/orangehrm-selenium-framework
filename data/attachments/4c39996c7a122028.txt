@@ -1,0 +1,5 @@
+2026-12-03 11:12:39  [INFO   ]  Open → https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-03 11:12:41  [INFO   ]  Type 'Admin' → ('name', 'username')
+2026-12-03 11:12:41  [INFO   ]  Type 'admin123' → ('name', 'password')
+2026-12-03 11:12:41  [INFO   ]  Click → ('xpath', "//button[@type='submit']")
+2026-12-03 11:12:44  [INFO   ]  Get text → ('xpath', "//h6[text()='Dashboard']")
