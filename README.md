@@ -2,7 +2,7 @@
 
 UI automation framework for the [OrangeHRM open-source demo](https://opensource-demo.orangehrmlive.com), built with **Python, Selenium 4, pytest, and Allure**. It uses the Page Object Model, a YAML config, a shared logger, screenshot-on-failure, and CI that publishes the Allure report to GitHub Pages.
 
-**Live report:** https://<your-username>.github.io/orangehrm-selenium-framework/
+**Live report:** https://korabuprashanth.github.io/orangehrm-selenium-framework/
 
 ## Tech Stack
 - Python 3.10+
@@ -93,4 +93,4 @@ On every push to `main`, GitHub Actions runs the suite and publishes the report 
 - The OrangeHRM demo resets periodically and its credentials are public. If logins fail, check the demo site first.
 
 ## Prashanth JK
-**Prashanth J Korabu** · [LinkedIn](linkedin.com/in/prashanth-korabu-54b252245) · [Email](prashanth.jkorabu@gmail.com)
+**Prashanth J Korabu** · [LinkedIn](https://www.linkedin.com/in/prashanth-korabu-54b252245) · [Email](prashanth.jkorabu@gmail.com)
