@@ -93,4 +93,4 @@ On every push to `main`, GitHub Actions runs the suite and publishes the report 
 - The OrangeHRM demo resets periodically and its credentials are public. If logins fail, check the demo site first.
 
 ## Prashanth JK
-**Prashanth J Korabu** · [LinkedIn](https://www.linkedin.com/in/prashanth-korabu-54b252245) · [Email](prashanth.jkorabu@gmail.com)
+**Prashanth J Korabu** · [LinkedIn](https://www.linkedin.com/in/prashanth-korabu-54b252245) · [prashanth.jkorabu@gmail.com](mailto:prashanth.jkorabu@gmail.com)
