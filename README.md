@@ -80,7 +80,7 @@ The report includes:
 
 On every push to `main`, GitHub Actions runs the suite and publishes the report to GitHub Pages. To enable it:
 1. Go to **Settings → Pages** and set the source to the `gh-pages` branch. It is created on the first run.
-2. Open the report at `https://<your-username>.github.io/orangehrm-selenium-framework/`.
+2. Open the report at `https://korabuprashanth.github.io/orangehrm-selenium-framework/`.
 
 ## Test Coverage
 
